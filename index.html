@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Random Quote Generator</title>
+  <link rel="stylesheet" href="quote.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Karla:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <div class="bg-lines">
+    <span></span><span></span><span></span>
+    <span></span><span></span><span></span>
+  </div>
+
+  <main class="app">
+
+    <div class="top-label">— quote of the moment —</div>
+
+    <div class="card">
+      <div class="quote-mark">"</div>
+      <p class="js-quote quote-text">Click the button below to get inspired.</p>
+      <div class="author-row">
+        <span class="dash">—</span>
+        <span class="js-author author-name">unknown</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="js-new-quote btn-primary">New Quote</button>
+    </div>
+
+    <div class="js-error error hidden"></div>
+
+  </main>
+
+  <script src="quote.js"></script>
+</body>
+</html>
